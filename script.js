@@ -21,7 +21,7 @@ function render(cat) {
         <span class="tag">${esc(d.category)}</span>
         <h3>${esc(d.title)}</h3>
         <p>${esc(d.summary)}</p>
-        <div class="meta">⏱ ${esc(d.time)} · 🍽 Serves ${esc(d.serves)}</div>
+        <div class="meta">⏱ ${esc(d.time)}${d.serves ? ` · 🍽 Serves ${esc(d.serves)}` : ""}</div>
       </div>
     </article>`).join("");
 }
@@ -43,7 +43,7 @@ function open(i) {
       <span class="tag">${esc(d.category)}</span>
       <h2>${esc(d.title)}</h2>
       <p class="lede">${esc(d.summary)}</p>
-      <div class="meta">⏱ ${esc(d.time)} · 🍽 Serves ${esc(d.serves)}</div>
+      <div class="meta">⏱ ${esc(d.time)}${d.serves ? ` · 🍽 Serves ${esc(d.serves)}` : ""}</div>
       <div class="recipe">
         <div><h4>Ingredients</h4><ul>${d.ingredients.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
         <div><h4>Method</h4><ol>${d.steps.map((x) => `<li>${esc(x)}</li>`).join("")}</ol></div>

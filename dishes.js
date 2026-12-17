@@ -136,5 +136,34 @@ const DISHES = [
       "Freeze flat: 6+ h for the blender method, or about 24 h for the Ninja Creami (Sorbet program, re-spin with 15 to 30 g liquid).",
       "Adjust after spinning: oleo if too sour, juice if too sweet. Rest 5 to 10 min before scooping."
     ]
+  },
+  {
+    title: "Coconut Ice Cream with Mango Sauce",
+    category: "Desserts",
+    image: "",
+    summary: "Twice-frozen, twice-blended coconut milk ice cream quenelles with a tart mango sauce and jelly pucks.",
+    time: "1.5 hrs + 6 hrs freezing",
+    ingredients: [
+      "Ice cream: 400 g full-fat unsweetened coconut milk (1 can)",
+      "Ice cream: 60 g sugar (75 g if skipping the honey)",
+      "Ice cream: 15 g honey or corn syrup",
+      "Ice cream: 5 g vanilla extract, a pinch of salt",
+      "Ice cream: up to 45 g extra coconut milk for blending",
+      "Mango sauce: 240 g set mango jelly (dim sum mango pudding mix)",
+      "Mango sauce: 120 g full-fat coconut milk, plus a splash to loosen",
+      "Mango sauce: 6 g citric acid dissolved in 5 g warm water",
+      "To serve: set mango jelly, cut into pucks",
+      "Note: the mango pudding mix contains milk powder, so this is not lactose free"
+    ],
+    steps: [
+      "Whisk the coconut milk, sugar, honey, vanilla and salt until the sugar dissolves. Chill about 1 hour.",
+      "First freeze: pour thin onto a lined baking sheet and freeze until firm, 1.5 to 2 hours (3 to 5 hours in a shallow container).",
+      "First blend: break into chunks and blend with an immersion blender, adding extra coconut milk 15 g at a time only as needed until smooth.",
+      "Second freeze: pack into a container and refreeze 2 to 3 hours or overnight. Re-blend 3 to 4 hours before serving if it is icy or dense.",
+      "Mango sauce: blend the jelly and coconut milk until completely smooth, loosening with a splash more coconut milk only if it is too thick to pour.",
+      "Stir the dissolved citric acid into about 80% of the sauce and keep the rest plain. Taste both cold: add acid 0.5 g at a time if still too sweet, or blend in the plain portion if it overshoots. Chill 30 minutes.",
+      "Temper the ice cream 10 to 15 minutes. Shape quenelles with two hot spoons onto a chilled tray and freeze 15 to 20 minutes.",
+      "Serve with the mango jelly pucks and the sauce drizzled beside them. Keep the sauce off the jelly, since the acid can soften the gel."
+    ]
   }
 ];
