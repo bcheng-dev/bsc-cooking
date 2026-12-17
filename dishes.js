@@ -143,6 +143,7 @@ const DISHES = [
     image: "",
     summary: "Twice-frozen, twice-blended coconut milk ice cream quenelles with a tart mango sauce and jelly pucks.",
     time: "1.5 hrs + 6 hrs freezing",
+    serves: "6–8",
     ingredients: [
       "Ice cream: 400 g full-fat unsweetened coconut milk (1 can)",
       "Ice cream: 60 g sugar (75 g if skipping the honey)",
