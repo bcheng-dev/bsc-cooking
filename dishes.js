@@ -32,21 +32,20 @@ const DISHES = [
     title: "Tuna Carpaccio",
     category: "Raw Bar",
     image: "images/tuna-carpaccio.jpg",
-    summary: "Paper-thin tuna with homemade citrus ponzu and salted cucumber.",
+    summary: "Paper-thin tuna with homemade citrus ponzu and a nest of seaweed salad.",
     time: "1 hr",
     serves: 11,
     ingredients: [
       "30 to 40 g sashimi-grade tuna per plate",
       "Ponzu: 1/4 cup soy sauce, 2 tbsp lemon juice, 2 tbsp lime juice",
       "Ponzu: 1 tbsp citrus oleo (or 1 tsp sugar), 1 tbsp water or shiitake soaking liquid",
-      "Cucumber, seeded and sliced 1 to 2 mm",
+      "Seaweed salad (goma wakame), a small mound per plate",
       "Olive oil and flaky salt (for the plain citrus version)"
     ],
     steps: [
       "Make the ponzu the morning of and chill it.",
       "Chill the tuna loin for 30 to 45 min and slice about 5 mm thick. Lay each slice between oiled parchment and press it out to 2 to 3 mm with the flat bottom of a bowl.",
-      "Salt the cucumber slices for 10 min and pat dry.",
-      "Plate the tuna, dress with about 1 tsp ponzu per plate at the last second, and finish with 2 or 3 cucumber slices."
+      "Plate the tuna, dress with about 1 tsp ponzu per plate at the last second, and finish with a small mound of seaweed salad in the center."
     ]
   },
   {
