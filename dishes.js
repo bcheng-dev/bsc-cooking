@@ -139,6 +139,7 @@ const DISHES = [
   },
   {
     title: "Coconut Ice Cream with Mango Sauce",
+    wip: true, // shows a "WIP" badge; delete this line when the recipe is final
     category: "Desserts",
     image: "",
     summary: "Twice-frozen, twice-blended coconut milk ice cream quenelles with a tart mango sauce and jelly pucks.",

@@ -18,7 +18,7 @@ function render(cat) {
     <article class="card" tabindex="0" data-i="${i}">
       <div class="card-media">${media(d, i)}</div>
       <div class="card-body">
-        <span class="tag">${esc(d.category)}</span>
+        <span class="tag">${esc(d.category)}</span>${d.wip ? '<span class="wip">WIP</span>' : ""}
         <h3>${esc(d.title)}</h3>
         <p>${esc(d.summary)}</p>
         <div class="meta">⏱ ${esc(d.time)}${d.serves ? ` · 🍽 Serves ${esc(d.serves)}` : ""}</div>
@@ -40,7 +40,7 @@ function open(i) {
   modalBody.innerHTML = `
     <div class="modal-media">${media(d, i)}</div>
     <div class="modal-content">
-      <span class="tag">${esc(d.category)}</span>
+      <span class="tag">${esc(d.category)}</span>${d.wip ? '<span class="wip">WIP</span>' : ""}
       <h2>${esc(d.title)}</h2>
       <p class="lede">${esc(d.summary)}</p>
       <div class="meta">⏱ ${esc(d.time)}${d.serves ? ` · 🍽 Serves ${esc(d.serves)}` : ""}</div>
