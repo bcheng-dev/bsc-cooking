@@ -7,7 +7,7 @@ const DISHES = [
   {
     title: "Tuna on Nori Crisps",
     category: "Raw Bar",
-    image: "",
+    image: "images/tuna-nori-crisps.jpg",
     summary: "Tuna poke with soy, sesame and shiso on a crisp of nori baked onto rice paper.",
     time: "Chips ahead + 15 min",
     serves: 11,
@@ -31,7 +31,7 @@ const DISHES = [
   {
     title: "Tuna Carpaccio",
     category: "Raw Bar",
-    image: "",
+    image: "images/tuna-carpaccio.jpg",
     summary: "Paper-thin tuna with homemade citrus ponzu and salted cucumber.",
     time: "1 hr",
     serves: 11,
@@ -44,7 +44,7 @@ const DISHES = [
     ],
     steps: [
       "Make the ponzu the morning of and chill it.",
-      "Chill the tuna loin for 30 to 45 min, slice about 5 mm thick, then press between oiled parchment to 2 to 3 mm.",
+      "Chill the tuna loin for 30 to 45 min and slice about 5 mm thick. Lay each slice between oiled parchment and press it out to 2 to 3 mm with the flat bottom of a bowl.",
       "Salt the cucumber slices for 10 min and pat dry.",
       "Plate the tuna, dress with about 1 tsp ponzu per plate at the last second, and finish with 2 or 3 cucumber slices."
     ]
@@ -52,7 +52,7 @@ const DISHES = [
   {
     title: "Salmon Belly Hand Rolls",
     category: "Raw Bar",
-    image: "",
+    image: "images/salmon-hand-roll.jpg",
     summary: "Lightly cured salmon belly, seasoned sushi rice, shiso and cucumber in crisp nori.",
     time: "1 hr",
     serves: 11,
@@ -120,7 +120,7 @@ const DISHES = [
   {
     title: "Lemon-Lime Sorbet",
     category: "Desserts",
-    image: "",
+    image: "images/sorbet.jpg",
     summary: "Bright, tart citrus sorbet with lemon-lime oleo, garnished with mint.",
     time: "2 hrs + freeze",
     serves: 11,
