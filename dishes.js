@@ -14,18 +14,18 @@ const DISHES = [
     ingredients: [
       "Nori sheets and Vietnamese rice paper (for the chips)",
       "400 g sashimi-grade tuna, 1 cm cubes, kept cold",
-      "2 tbsp soy sauce (start with 1)",
-      "1 tsp sesame oil",
-      "1/4 cup onion, sliced very thin and diced",
-      "1 tbsp toasted sesame seeds",
-      "Optional: 1 tsp lime juice, a few drops of citrus oleo, shiso ribbons, scallion",
+      "36 g soy sauce (start with 18 g)",
+      "4 g sesame oil",
+      "40 g onion, sliced very thin and diced",
+      "9 g toasted sesame seeds",
+      "Optional: 5 g lime juice, a few drops of citrus oleo, shiso ribbons, scallion",
       "Seaweed salad to serve (55 to 60 g per person)"
     ],
     steps: [
       "Press nori onto rice paper and bake until both are dry and crisp together. Cool on a rack for 30 min and store airtight at room temperature.",
       "Soak the onion in cold water for 5 min, drain and pat dry.",
       "Within 10 min of serving, dress the tuna with soy, sesame oil and onion. Fold in sesame seeds and shiso last.",
-      "Spoon a heaped tablespoon onto each chip at the last second and serve with seaweed salad."
+      "Spoon 30 to 40 g onto each chip at the last second and serve with seaweed salad."
     ]
   },
   {
@@ -37,15 +37,15 @@ const DISHES = [
     serves: 11,
     ingredients: [
       "30 to 40 g sashimi-grade tuna per plate",
-      "Ponzu: 1/4 cup soy sauce, 2 tbsp lemon juice, 2 tbsp lime juice",
-      "Ponzu: 1 tbsp citrus oleo (or 1 tsp sugar), 1 tbsp water or shiitake soaking liquid",
+      "Ponzu: 70 g soy sauce, 30 g lemon juice, 30 g lime juice",
+      "Ponzu: 20 g citrus oleo (or 4 g sugar), 15 g water or shiitake soaking liquid",
       "Seaweed salad (goma wakame), a small mound per plate",
       "Olive oil and flaky salt (for the plain citrus version)"
     ],
     steps: [
       "Make the ponzu the morning of and chill it.",
       "Chill the tuna loin for 30 to 45 min and slice about 5 mm thick. Lay each slice between oiled parchment and press it out to 2 to 3 mm with the flat bottom of a bowl.",
-      "Plate the tuna, dress with about 1 tsp ponzu per plate at the last second, and finish with a small mound of seaweed salad in the center."
+      "Plate the tuna, dress with about 5 g ponzu per plate at the last second, and finish with a small mound of seaweed salad in the center."
     ]
   },
   {
@@ -56,10 +56,10 @@ const DISHES = [
     time: "1 hr",
     serves: 11,
     ingredients: [
-      "0.75 lb sashimi-grade salmon belly (20 to 30 g per person)",
+      "340 g sashimi-grade salmon belly (20 to 30 g per person)",
       "Light cure: salt and sugar 2:1, 2 g per 100 g fish",
-      "2 cups dry sushi rice",
-      "Per cup of rice: 2 tbsp rice vinegar, 1 tbsp sugar, 1/2 tsp salt",
+      "400 g dry sushi rice",
+      "Sushi vinegar for 400 g rice: 60 g rice vinegar, 25 g sugar, 6 g salt",
       "Nori sheets",
       "Shiso leaves, cucumber sticks",
       "Optional: avocado, ikura"
@@ -81,15 +81,15 @@ const DISHES = [
     ingredients: [
       "1.5 L water and 3 dashi packs (optional: 10 g bonito)",
       "2 medium onions, sliced thin",
-      "1 block tofu (about 14 oz), 1 cm cubes",
-      "4 to 6 tbsp miso",
+      "400 g tofu, 1 cm cubes",
+      "70 to 105 g miso (start with 70 g)",
       "Optional: 4 to 6 rehydrated dried shiitake, sliced, plus soaking liquid",
       "Scallion to finish"
     ],
     steps: [
       "Simmer the water with dashi packs for about 3 min, then remove the packs.",
       "Simmer the onions (and shiitake) for 5 min, then add tofu for 2 to 3 min.",
-      "Turn the heat low or off. Whisk the miso with a ladle of hot dashi and stir it in, adding more a tablespoon at a time to taste.",
+      "Turn the heat low or off. Whisk the miso with a ladle of hot dashi and stir it in, adding about 18 g at a time to taste.",
       "Never boil after adding miso. Stir before each ladle and finish with scallion."
     ]
   },
@@ -104,7 +104,7 @@ const DISHES = [
       "1500 g skin-on pork belly, kept whole",
       "Meat rub: 12 g kosher salt, 2 g five spice, 1.5 g white pepper, 3 g sugar",
       "Skin rub: 7 g baking powder, 6 g kosher salt, plus 6 g coarse salt before cooking",
-      "Ssamjang: 6 tbsp doenjang, 3 tbsp gochujang, 1 tbsp sesame oil, 3 garlic cloves, 1 to 2 tbsp sugar, 3 tbsp scallion",
+      "Ssamjang: 110 g doenjang, 55 g gochujang, 13 g sesame oil, 15 g garlic (about 3 cloves), 12 to 25 g sugar, 15 g scallion",
       "To serve: butter and red leaf lettuce, shiso, sliced raw garlic, kimchi, pickled cucumber and daikon, rice"
     ],
     steps: [
@@ -112,7 +112,7 @@ const DISHES = [
       "Rub the meat sides with the meat rub and work a thin layer of skin rub into the score lines.",
       "Dry uncovered on a rack, skin up, in the fridge for 12 to 24 h until the skin is dry and tight.",
       "Brush off the powder, pat dry and sprinkle with coarse salt.",
-      "Air fry skin up at 160 C (320 F) for 40 to 45 min, pouring off fat once or twice, then 200 C (400 F) for 15 to 20 min, checking every 5 min.",
+      "Air fry skin up at 160 °C for 40 to 45 min, pouring off fat once or twice, then 200 °C for 15 to 20 min, checking every 5 min.",
       "Rest 10 min, flip skin down and cut into 2 cm pieces. Mix the ssamjang and rest it 20 to 30 min. Serve with lettuce and sides."
     ]
   },
@@ -124,16 +124,16 @@ const DISHES = [
     time: "2 hrs + freeze",
     serves: 11,
     ingredients: [
-      "1.5 cups sugar (part can be lemon-lime oleo or lemon sugar)",
-      "2.25 cups water",
-      "3/4 cup lemon juice",
-      "3/4 cup lime juice",
+      "300 g sugar (part can be lemon-lime oleo or lemon sugar, weighed and subtracted)",
+      "530 g water",
+      "180 g lemon juice",
+      "180 g lime juice",
       "Mint or candied peel to garnish"
     ],
     steps: [
       "Dissolve the sugar in the water over medium heat. Off the heat, steep any zest or lemon sugar for 15 to 20 min and strain.",
       "Stir in the juices, chill at least 2 h and taste cold.",
-      "Freeze flat: 6+ h for the blender method, or about 24 h for the Ninja Creami (Sorbet program, re-spin with 1 to 2 tbsp liquid).",
+      "Freeze flat: 6+ h for the blender method, or about 24 h for the Ninja Creami (Sorbet program, re-spin with 15 to 30 g liquid).",
       "Adjust after spinning: oleo if too sour, juice if too sweet. Rest 5 to 10 min before scooping."
     ]
   }
