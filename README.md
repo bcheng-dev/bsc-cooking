@@ -6,7 +6,7 @@ A simple static site for showing off dishes and recipes, hosted free on GitHub P
 
 | What | Where |
 | --- | --- |
-| Your name, intro, about text, email, Instagram | `index.html` (search for "Your Name" and `you@example.com`) |
+| Site title, intro and about text | `index.html` |
 | Dishes and recipes | `dishes.js` |
 | Food photos | Drop them in `images/`, then set `image: "images/your-photo.jpg"` in `dishes.js` |
 | Your portrait | Save it as `images/me.jpg` |
